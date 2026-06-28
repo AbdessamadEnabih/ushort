@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Unshort — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #0f0f0f; line-height: 1.6; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; margin-top: 28px; }
+  p, li { font-size: 14px; color: #333; }
+  .updated { color: #888; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>Unshort — Privacy Policy</h1>
+  <p class="updated">Last updated: June 28, 2026</p>
+
+  <p>Unshort is a browser extension that blocks YouTube Shorts. This page explains what data the extension handles.</p>
+
+  <h2>What we collect</h2>
+  <p>Nothing is collected by us. Unshort does not have a server, does not send any data over the network, and does not use any analytics or tracking services.</p>
+
+  <h2>What's stored, and where</h2>
+  <p>Unshort stores the following information locally on your device, using Chrome's built-in <code>storage.local</code> API:</p>
+  <ul>
+    <li>Whether blocking is currently turned on or off</li>
+    <li>A count of how many Shorts have been blocked, broken down by day, used to show your stats and streak</li>
+  </ul>
+  <p>This data never leaves your device. It is not transmitted to us, to Google, or to any third party. Uninstalling the extension permanently deletes this data.</p>
+
+  <h2>Permissions explained</h2>
+  <ul>
+    <li><strong>Storage</strong> — to save your on/off setting and stats locally, as described above.</li>
+    <li><strong>Notifications</strong> — used only to show a local milestone notification (e.g. "you've blocked 100 Shorts"). No data is sent to generate these.</li>
+    <li><strong>Alarms</strong> — used to periodically refresh the toolbar badge so it reflects the correct day's count.</li>
+    <li><strong>Host permission for youtube.com</strong> — required so the extension can detect and hide Shorts elements on YouTube pages, and redirect away from Shorts video URLs.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the "last updated" date above will be revised. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about this policy, contact: [your support email here]</p>
+</body>
+</html>
